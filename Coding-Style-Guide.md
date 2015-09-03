@@ -178,6 +178,8 @@ Wrong:
 
 * Classes member should be alphabetized, and grouped into sections (Fields, Constructors, Properties, Events, Methods, Private interface implementations, Nested types)
 
+* Clumps of sections should be grouped into regions when possible.
+
 Example
 
     using System;
@@ -185,18 +187,21 @@ Example
 
     public class MyClass : MonoBehavior
     {
-        // fields
+        #region Fields
         int foo;
+        #endregion
 
-        // properties
+        #region Properties
         public int Foo { get { … } set { … } }
+        #endregion
 
-        // methods
+        #region methods
         void MyMethod(int number)
         {
             int value = number + 2;
             Debug.Log(value);
         }
+        #endregion
     }
 
 ## Functions
@@ -227,7 +232,7 @@ Right
         }
     }
 
-    void ResetGame();
+    void ResetGame()
     {
         Level.Reset();
         Player.Reset();
