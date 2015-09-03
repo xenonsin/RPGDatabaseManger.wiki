@@ -187,21 +187,21 @@ Example
 
     public class MyClass : MonoBehavior
     {
-        #region Fields
+    #region Fields
         int foo;
-        #endregion
+    #endregion
 
-        #region Properties
+    #region Properties
         public int Foo { get { … } set { … } }
-        #endregion
+    #endregion
 
-        #region methods
+    #region Methods
         void MyMethod(int number)
         {
             int value = number + 2;
             Debug.Log(value);
         }
-        #endregion
+    #endregion
     }
 
 ## Functions
