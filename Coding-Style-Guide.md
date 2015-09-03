@@ -168,6 +168,8 @@ Wrong:
 
 * **Do** not prefix enums, classes, or delegates with any letter
 
+* **DO** use descriptive variable/function names (i.e. NOT  x,y,z  YES windowWidth, windowHeight)
+
 ##File Organization
 
 * Source files should contain only one public type, although multiple internal classes are allowed
@@ -197,4 +199,17 @@ Example
         }
     }
 
+## Functions
 
+- Functions should encompass a single task. Separate large blocks of code to make it more readable.
+
+Example
+
+    if (someExpression)
+    {
+       DoSomething();
+    }
+    else
+    {
+       DoSomethingElse();
+    }
