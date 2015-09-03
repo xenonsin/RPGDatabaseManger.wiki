@@ -203,13 +203,33 @@ Example
 
 - Functions should encompass a single task. Separate large blocks of code to make it more readable.
 
-Example
+- Make functions for tasks that repeat. Try to lessen duplicate code.
 
-    if (someExpression)
+Wrong
+
+    void Update()
     {
-       DoSomething();
+        if (dead)
+        {
+            Level.Reset();
+            Player.Reset();
+            GUI.Reset();
+        }
     }
-    else
+
+Right
+
+    void Update()
     {
-       DoSomethingElse();
+        if (dead)
+        {
+           ResetGame();
+        }
+    }
+
+    void ResetGame();
+    {
+        Level.Reset();
+        Player.Reset();
+        GUI.Reset();
     }
